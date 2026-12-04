@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>نظام الضحى</title>
+<title>ابو سعده برو</title>
 <meta name="theme-color" content="#0f6b63">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -110,7 +110,7 @@ fieldset.fs legend{padding:0 6px;color:var(--muted);font-size:13px}
 
 <div class="wrap">
   <header class="top">
-    <div><h1>نظام الضحى</h1><div class="sub">البيانات متزامنة لحظيًا بين كل الأجهزة والمستخدمين</div></div>
+    <div><h1>ابو سعده برو</h1><div class="sub">البيانات متزامنة لحظيًا بين كل الأجهزة والمستخدمين</div></div>
     <div class="role" id="who"></div>
   </header>
   <div class="cos" id="cos" role="group" aria-label="الشركات"></div>
@@ -1548,7 +1548,7 @@ function gate(html) { const g = $('#gate'); g.innerHTML = '<div class="card gcar
 const gOut = '<div class="act" style="margin-top:12px"><button class="btn alt" id="g-out">خروج</button></div>';
 async function showLogin(msg) {
   let boot = false; try { boot = !(await FB.getDoc(FB.doc(FB.db, 'bootstrap', 'main'))).exists(); } catch (e) {}
-  gate('<h2>نظام الضحى</h2><p class="sub" style="margin-top:0">سجّل دخولك بالإيميل وكلمة السر</p>' + (msg ? '<div class="banner bad">' + esc(msg) + '</div>' : '') +
+  gate('<h2>ابو سعده برو</h2><p class="sub" style="margin-top:0">سجّل دخولك بالإيميل وكلمة السر</p>' + (msg ? '<div class="banner bad">' + esc(msg) + '</div>' : '') +
     '<label>الإيميل<input id="g-mail" type="email" autocomplete="username" dir="ltr"></label><label>كلمة السر<input id="g-pass" type="password" autocomplete="current-password" dir="ltr"></label>' +
     '<div class="act" style="margin-top:12px"><button class="btn" id="g-login">دخول</button><button class="btn alt" id="g-forgot">نسيت كلمة السر</button></div>' +
     (boot ? '<hr><p class="sub">أول مرة تشغّل النظام؟ أنشئ حساب الإدارة.</p><button class="btn alt" id="g-setup">إنشاء أول حساب (الإدارة)</button>' : ''));
